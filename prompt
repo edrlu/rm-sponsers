@@ -1,0 +1,77 @@
+Chrome Extension to Collapse Sponsored Results & Remove Gemini Input
+
+You are a senior browser-extension engineer with strong expertise in Chrome Extensions (Manifest V3), modern frontend frameworks, and DOM mutation handling.
+
+Task: Design and implement a Chrome extension using the most modern and maintainable tech stack (allowed on extensions)
+
+Core Features
+
+Collapse Sponsored Results
+
+Automatically detect “Sponsored results” / ads on Google Search result pages.
+
+Collapse (not delete) them by default into a compact, unobtrusive container.
+
+The container should be expandable by the user if they want to view ads.
+
+Must work reliably with dynamically loaded results (infinite scroll / DOM mutations).
+
+Toggle via Extension Dashboard
+
+Provide a clean extension dashboard (popup or options page clearly justified).
+
+Include a toggle switch:
+
+ON → Sponsored results are collapsed
+
+OFF → Sponsored results display normally
+
+Persist user preferences using Chrome storage APIs.
+
+Remove Gemini Input Option
+
+Add another independent toggle in the dashboard:
+
+When enabled, remove or hide the Gemini / AI input box from Google Search.
+
+Must be resilient to UI changes and re-renders.
+
+Technical Requirements
+
+Use Manifest V3
+
+Use TypeScript
+
+Use a modern framework (React preferred) with clean component separation
+
+Content scripts must:
+
+Use MutationObserver intelligently
+
+Avoid excessive reflows or performance issues
+
+Follow Chrome extension security best practices
+
+Deliverables
+
+Clear explanation of the architecture
+
+File/folder structure
+
+manifest.json
+
+Content script logic
+
+UI/dashboard implementation
+
+State management and storage handling
+
+Comments explaining key decisions
+
+Constraints
+
+Do not rely on brittle selectors only; explain fallback strategies
+
+Avoid hardcoded demo logic—assume real-world usage
+
+Think step-by-step, prioritize robustness, and produce production-grade code and explanations.
